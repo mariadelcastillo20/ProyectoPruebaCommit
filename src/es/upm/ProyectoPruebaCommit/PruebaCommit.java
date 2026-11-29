@@ -31,6 +31,9 @@ public class PruebaCommit {
 	
 		int pos = busquedaBinaria(numeros, 8);
 		System.out.println("Posicion del 8: " + pos);
+		
+		System.out.print("Probando imprimir");
+		System.out.print(" sin salto de línea");
 	}
 	
 	public static int factorial(int n) {
