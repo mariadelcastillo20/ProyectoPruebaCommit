@@ -34,6 +34,18 @@ public class PruebaCommit {
 		
 		System.out.print("Probando imprimir");
 		System.out.print(" sin salto de línea");
+		
+		System.out.println("Probando ordenacion");
+
+		int[] desordenados = {9, 3, 7, 1, 5, 2};
+
+		ordenarBurbuja(desordenados);
+
+		System.out.print("Array ordenado: ");
+		for (int n : desordenados) {
+		    System.out.print(n + " ");
+		}
+		System.out.println();
 	}
 	
 	public static int factorial(int n) {
